@@ -20,4 +20,8 @@
 
 * [Reddit API](http://www.reddit.com/dev/api)
 
+* [Gosugamers data](http://dotaprj.me/api/v2/gg/)
+
+* [JoinDota data](http://dotaprj.me/api/v2/jd/)
+
 
